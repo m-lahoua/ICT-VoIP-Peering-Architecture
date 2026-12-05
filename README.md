@@ -68,7 +68,3 @@ Designed during a network engineering internship at **Substancium** (embedded wi
 * `*.pkt` — Cisco Packet Tracer network simulation file containing all pre-configured routers, switches, IP phones, and servers.
 * `rapport.docx` — Full internship report covering project requirements, step-by-step Cisco IOS CLI configurations, and validation results.
 * `tableau_d'adressage.docx` — Complete VLSM subnetting tables for Data, Voice, and Serial links, plus a Traditional Fax vs. Fax over IP (FoIP) comparison.
-
-## Author
-
-* **Mohammed Lahoua** — EST Salé (Computer Systems & Networks) | Internship at **Substancium**[cite: 5, 6]
